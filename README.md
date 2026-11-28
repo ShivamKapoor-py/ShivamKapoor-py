@@ -1,88 +1,92 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:05000F,40:240B46,100:8B5CF6&text=SHIVAM%20KAPOOR&fontSize=52&fontColor=FFFFFF&fontAlignY=42&animation=twinkling&desc=ENGINEERING%20INTELLIGENCE&descSize=14&descAlignY=65&descColor=C4A7FF" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:02010A,25:180A35,60:42158B,100:08021C&text=SHIVAM%20KAPOOR&fontSize=58&fontColor=FFFFFF&fontAlignY=45&animation=twinkling&stroke=9B5CFF&strokeWidth=1" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2500&pause=900&color=B98CFF&center=true&vCenter=true&width=700&lines=INITIALIZING+NEURAL.EXE...;HELLO%2C+WORLD.+I'M+SHIVAM.;AI+%2F+ML+ENGINEER+IN+PROGRESS;BUILDING+INTELLIGENT+SYSTEMS;THINK.+INNOVATE.+AUTOMATE." />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=A970FF&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Enthusiast;Computer+Science+Engineer;Building+Intelligent+Systems;Exploring+the+Future+of+AI" />
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-8B5CF6?style=for-the-badge&logo=probot&logoColor=white"/>
+<img src="https://img.shields.io/badge/IDENTITY-DEVELOPER-171022?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL%20INTELLIGENCE-6D28D9?style=for-the-badge"/>
+
+</div>
 
 <br/>
 
-<img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL%20INTELLIGENCE-8B5CF6?style=flat-square"/>
-<img src="https://img.shields.io/badge/DOMAIN-MACHINE%20LEARNING-6D28D9?style=flat-square"/>
-<img src="https://img.shields.io/badge/MINDSET-INNOVATE%20%26%20BUILD-9333EA?style=flat-square"/>
+<div align="center">
+
+```text
+╔══════════════════════════════════════════════╗
+║             DEVELOPER PROFILE                ║
+╠══════════════════════════════════════════════╣
+║  NAME       : SHIVAM KAPOOR                  ║
+║  EDUCATION  : B.TECH COMPUTER SCIENCE        ║
+║  UNIVERSITY : BENNETT UNIVERSITY              ║
+║  DOMAIN     : AI / ML / SOFTWARE ENGINEERING║
+║  STATUS     : CONSTANTLY EVOLVING             ║
+╚══════════════════════════════════════════════╝
+```
 
 </div>
 
----
+## ⟡ THE MIND
+
+**Not just writing code. Building intelligence.**
+
+Exploring the intersection of Artificial Intelligence, Machine Learning and Software Engineering to transform complex ideas into intelligent solutions.
+
+## ⟡ TECHNOLOGY MATRIX
 
 <div align="center">
 
-### `WHO AM I?`
-
-**Computer Science Engineer | AI/ML Enthusiast**
-
-Interested in building intelligent systems, developing scalable software, and exploring technologies that solve real-world problems.
-
-</div>
-
----
-
-### `TECHNICAL ARSENAL`
-
-<div align="center">
-
-**PROGRAMMING**
+**01 / PROGRAMMING**
 
 <img src="https://skillicons.dev/icons?i=python,cpp,java,js&theme=dark"/>
 
 <br/><br/>
 
-**AI / MACHINE LEARNING**
+**02 / ARTIFICIAL INTELLIGENCE**
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark"/>
 
 <br/><br/>
 
-**BACKEND & DEVELOPMENT**
+**03 / BACKEND ENGINEERING**
 
 <img src="https://skillicons.dev/icons?i=fastapi,flask,html,css&theme=dark"/>
 
 <br/><br/>
 
-**TOOLS & TECHNOLOGIES**
+**04 / DEVELOPMENT ENVIRONMENT**
 
 <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode&theme=dark"/>
 
 </div>
 
----
-
-### `AREAS OF INTEREST`
+## ⟡ AREAS OF EXPLORATION
 
 <div align="center">
 
-`ARTIFICIAL INTELLIGENCE` · `MACHINE LEARNING`
-
-`DEEP LEARNING` · `NATURAL LANGUAGE PROCESSING`
-
-`COMPUTER VISION` · `MLOPS`
-
-`SOFTWARE ENGINEERING` · `INTELLIGENT SYSTEMS`
+<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/MACHINE_LEARNING-6D28D9?style=flat-square"/>
+<img src="https://img.shields.io/badge/DEEP_LEARNING-9333EA?style=flat-square"/>
+<img src="https://img.shields.io/badge/NLP-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/COMPUTER_VISION-5B21B6?style=flat-square"/>
+<img src="https://img.shields.io/badge/MLOPS-4C1D95?style=flat-square"/>
+<img src="https://img.shields.io/badge/SOFTWARE_ENGINEERING-312E81?style=flat-square"/>
 
 </div>
 
----
+<br/>
 
 <div align="center">
 
-### `BUILDING. LEARNING. EVOLVING.`
-
-*Turning complex ideas into intelligent solutions.*
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1500&color=9B5CFF&center=true&vCenter=true&width=650&lines=THE+FUTURE+IS+BUILT%2C+NOT+PREDICTED.;KEEP+EXPLORING.+KEEP+CREATING.;SEE+YOU+ON+THE+OTHER+SIDE." />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:8B5CF6,50:240B46,100:05000F&section=footer" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:8B5CF6,45:32105F,100:02010A"/>
 
 </div>
