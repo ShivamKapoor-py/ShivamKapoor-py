@@ -1,9 +1,6 @@
+
 <div align="center">
 
-# SHIVAM KAPOOR
-
-AI / ML Developer
-
-[▶ Watch My Video](shivam.mp4)
+<img src="shivam.gif" width="100%" alt="Shivam coding in his futuristic workstation"/>
 
 </div>
